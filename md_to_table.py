@@ -294,7 +294,13 @@ def parse_markdown(markdown_file, title=None, skip_core=True):
                 print(f"  Skipping '{table_name}' (not a full D66 table: {count} of 36 entries; add by hand if wanted)")
                 continue
 
+            # A numbered table title ("1. Why You Went", Lost Worlds!) keeps
+            # its number in the book's index only: the id must not start with
+            # a digit (it is a JavaScript key), and the app lists by name.
+            table_name = re.sub(r'^\d+(\.\d+)*\.?\s+', '', table_name)
             table_id = slugify(table_name).replace('-', '_')
+            if table_id[:1].isdigit():
+                table_id = 't_' + table_id
             first = table_id.split('_')[0]
             if first in INSPIRATION_TABLE_NAMES:
                 # "Verbs & Actions", "Nouns & Concepts" (Celtic Fantasy)

@@ -405,6 +405,23 @@ export const supplements = [
     enabled: true,
     flavorOf: 'get-inspired',
     description: 'Get Inspired flavor themed for Mech Requiem adventures'
+  },
+  {
+    id: 'lost-worlds-adventure',
+    name: 'Lost Worlds Adventure Tables',
+    file: 'tables/supplements/lost-worlds.js',
+    version: '1.0',
+    enabled: true,
+    description: 'Lost Worlds supplemental adventure tables and character generator'
+  },
+  {
+    id: 'lost-worlds-inspired',
+    name: 'Lost Worlds Inspiration',
+    file: 'tables/flavors/lost-worlds-inspired.js',
+    version: '1.0',
+    enabled: true,
+    flavorOf: 'get-inspired',
+    description: 'Get Inspired flavor themed for Lost Worlds adventures'
   }
   // Template for adding new supplements:
   // {
