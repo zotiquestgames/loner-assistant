@@ -644,6 +644,16 @@
                 <p class="text-muted" style="margin-top: var(--space-md); font-size: 0.85rem;">
                     Export your data for backup or sharing. Import previously exported sessions, campaigns, or full database backups.
                 </p>
+                <h4 id="privacy" style="margin-top: var(--space-lg);">Privacy and your data</h4>
+                <p class="text-muted" style="font-size: 0.85rem;">
+                    Loner Assistant stores everything you create (campaigns, characters, notes, rolls and settings) only in this browser, in IndexedDB and localStorage.
+                    Nothing is sent to Zotiquest Games or to anyone else, and there are no cookies, accounts, analytics or trackers.
+                    The hosting provider (Netlify) receives the technical data of every web request, such as your IP address, to deliver the app.
+                    Your data stays on this device until you delete it here or clear this site's data in your browser.
+                </p>
+                <button class="btn btn-danger" onclick="deleteAllLocalData()" title="Delete every campaign, character, note and setting stored in this browser">
+                    Delete All Data
+                </button>
             </details>
 
         </div>
@@ -721,6 +731,7 @@
         <p>
             <strong>Loner</strong> © 2021-2026 Roberto Bisceglie.
             This app is licensed under the <a href="https://opensource.org/licenses/MIT" target="_blank" rel="noopener">MIT License</a>.
+            Your data stays in this browser: no cookies, no accounts, no tracking.
         </p>
     </footer>
 

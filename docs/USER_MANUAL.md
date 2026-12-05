@@ -26,6 +26,7 @@ Welcome to the **Loner Assistant**, your digital companion for playing the Loner
     - [Note Exporting](#note-exporting)
     - [Exporting (Data Backup)](#exporting-data-backup)
     - [Importing](#importing)
+  - [Privacy and Your Data](#privacy-and-your-data)
   - [Keyboard Shortcuts](#keyboard-shortcuts)
   - [Mobile Usage](#mobile-usage)
 
@@ -157,6 +158,14 @@ You can export just the text content of your current session notes:
 - Select the type of import (Session, Campaign, or Full Database).
 - Choose the JSON file you previously exported.
 - **Warning**: Importing a Full Database backup will **replace** all existing data!
+
+## Privacy and Your Data
+
+Loner Assistant keeps everything you create (campaigns, sessions, characters, NPCs, notes, rolls and settings) only in your browser, using IndexedDB and localStorage. Nothing is sent to Zotiquest Games or to any third party: there are no accounts, cookies, analytics or trackers. The hosting provider (Netlify) receives the technical data of each web request, such as your IP address, in order to deliver the app.
+
+- **Backups**: export files are saved on your device and go only where you put them.
+- **Delete everything**: in the Tools view, open **Data Management** and click **Delete All Data**. This erases the database, the settings and the offline cache from this browser. It cannot be undone.
+- Clearing this site's data in your browser settings has the same effect.
 
 ## Keyboard Shortcuts
 

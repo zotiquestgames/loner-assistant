@@ -266,6 +266,13 @@ export const ManualSystem = {
         <li>Choose the JSON file you previously exported.</li>
         <li><strong>Warning</strong>: Importing a Full Database backup will <strong>replace</strong> all existing data!</li>
         </ul>
+        <h2 id="privacy-and-your-data">Privacy and Your Data</h2>
+        <p>Loner Assistant keeps everything you create (campaigns, sessions, characters, NPCs, notes, rolls and settings) only in your browser, using IndexedDB and localStorage. Nothing is sent to Zotiquest Games or to any third party: there are no accounts, cookies, analytics or trackers. The hosting provider (Netlify) receives the technical data of each web request, such as your IP address, in order to deliver the app.</p>
+        <ul>
+        <li><strong>Backups</strong>: export files are saved on your device and go only where you put them.</li>
+        <li><strong>Delete everything</strong>: in the Tools view, open <strong>Data Management</strong> and click <strong>Delete All Data</strong>. This erases the database, the settings and the offline cache from this browser. It cannot be undone.</li>
+        <li>Clearing this site's data in your browser settings has the same effect.</li>
+        </ul>
         <h2 id="keyboard-shortcuts">Keyboard Shortcuts</h2>
         <table border="1" style="border-collapse: collapse; width: 100%;">
         <tr><td>Shortcut</td><td>Action</td><td>Notes</td></tr>
