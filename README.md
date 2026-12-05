@@ -22,7 +22,11 @@
 2. **Open** `index.html` in any modern web browser (Chrome, Firefox, Edge, Safari).
 3. **Start Playing!** Create a campaign and your first character.
 
-> **Note**: Since this app runs entirely in the browser, clearing your browser cache/data for the site will delete your campaigns. Use the **Export** feature (coming soon/if available) to back up your data.
+> **Note**: Since this app runs entirely in the browser, clearing your browser cache/data for the site will delete your campaigns. Use **Export All Data** in the Tools view to back up your data.
+
+## Privacy
+
+Loner Assistant has no server, accounts, cookies, analytics or trackers. Everything you create stays in your browser (IndexedDB and localStorage) and is never sent to Zotiquest Games or third parties. The hosting provider (Netlify) sees only the technical data of each web request, such as the IP address. **Delete All Data** under Tools > Data Management erases everything the app stored in the browser.
 
 ## 📚 Documentation
 

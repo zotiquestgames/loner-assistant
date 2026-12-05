@@ -201,6 +201,34 @@ function loadThemePreference() {
 }
 
 /**
+ * Delete every piece of user data this app keeps in the browser:
+ * the IndexedDB database, localStorage, and the service worker caches.
+ * The app holds no data anywhere else, so this is a complete erasure.
+ */
+async function deleteAllLocalData() {
+  const ok = confirm(
+    'Delete ALL data stored by Loner Assistant in this browser?\n\n' +
+    'Campaigns, characters, notes, rolls and settings will be erased. ' +
+    'This cannot be undone. Export a backup first if you want to keep anything.'
+  );
+  if (!ok) return;
+  try {
+    db.close();
+    await db.delete();
+    localStorage.clear();
+    if ('caches' in window) {
+      const keys = await caches.keys();
+      await Promise.all(keys.map((key) => caches.delete(key)));
+    }
+  } catch (error) {
+    console.error('Delete all data failed:', error);
+    alert('Some data could not be deleted. Clear this site\'s data from your browser settings.');
+    return;
+  }
+  location.reload();
+}
+
+/**
  * Export menu toggle (Session Notes header dropdown)
  */
 function toggleExportMenu(event) {
@@ -284,6 +312,7 @@ function exposeCuratedGlobals() {
   window.closeModal = UI.closeModal;
   window.toggleNavMenu = UI.toggleNavMenu;
   window.toggleTheme = toggleTheme;
+  window.deleteAllLocalData = deleteAllLocalData;
   window.toggleExportMenu = toggleExportMenu;
   window.hideExportMenu = hideExportMenu;
   window.saveNotes = Editor.saveNotes;

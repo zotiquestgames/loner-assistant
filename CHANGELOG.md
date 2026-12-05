@@ -2,6 +2,21 @@
 
 All notable changes to Loner Assistant are documented here.
 
+## Unreleased
+
+### Added
+
+- **Privacy and your data**: a note in Tools > Data Management, in the
+  footer, in the user manual and in the README. It states that all data
+  stays in the browser, with no cookies, accounts, analytics or trackers.
+- **Delete All Data** button in Tools > Data Management. It erases the
+  IndexedDB database, localStorage and the offline cache after a
+  confirmation. Before, this was only available from the browser console.
+
+### Fixed
+
+- README: the backup note no longer calls Export "coming soon".
+
 ## v2.5.1 - 2026-11-26
 
 ### Changed
