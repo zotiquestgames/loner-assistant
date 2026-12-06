@@ -15,6 +15,11 @@ All notable changes to Loner Assistant are documented here.
 
 ### Fixed
 
+- **Sample campaign** for first-time users now follows the Loner 4e Core
+  Rules example: Zahra Nakajima (Witty Street Cat), the Leton datapad job
+  for Tobias Wethern, and the NPCs Tobias Wethern, Melina Reade, Rael, the
+  Leton Corporation and the Naturalist Order. It replaces the generic
+  "Sample Campaign" with Zahra Kane. Existing data is not changed.
 - README: the backup note no longer calls Export "coming soon".
 
 ## v2.5.1 - 2026-11-26
