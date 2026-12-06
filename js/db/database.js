@@ -536,26 +536,80 @@ export async function initializeSampleData() {
 
     console.log('No existing data, creating sample campaign...');
 
-    // Create a sample campaign
+    // Sample campaign: the running example of the Loner 4e Core Rules
+    // (Zahra Nakajima and the Leton datapad job). Keep it in step with
+    // docs/core/loner-4e.md in zotiquestgames/loner.
     const campaignId = await createCampaign(
-      'Sample Campaign',
-      'A mysterious adventure in a cyberpunk city'
+      'The Leton Datapad',
+      'Tobias Wethern took Zahra under his wing when her parents died, so she cannot say no to him now. ' +
+      'He needs her to steal a datapad from the Leton Corporation before the site is decommissioned by end of week. ' +
+      'Once the site is sealed, the drive is gone for good.'
     );
 
-    // Create a sample character
+    // The Core Rules example Protagonist
     await createCharacter({
       campaignId: campaignId,
-      name: 'Zahra Kane',
-      concept: 'Street-smart hacker',
-      skills: ['Hacking', 'Stealth'],
-      frailty: 'Haunted by past',
-      gear: ['Cyberdeck', 'Lockpicks'],
-      goalMotive: 'Clear her name',
-      nemesis: 'The Syndicate'
+      name: 'Zahra Nakajima',
+      concept: 'Witty Street Cat',
+      skills: ['Streetwise', 'Nimble'],
+      frailty: 'Merciful',
+      gear: ['Knife', 'Low O2 Supplement'],
+      goalMotive: 'Goal: Obtain unknown technology to save her planet. ' +
+        'Motive: She feels responsible for her home\'s survival.',
+      nemesis: 'The Naturalist Order, a group that seeks to suppress technological progress',
+      luck: 6
     });
 
-    // Create a sample session
-    await createSession(campaignId, 'The Heist Begins');
+    // The Core Rules example NPCs and factions
+    await createNPC(campaignId, {
+      name: 'Tobias Wethern',
+      concept: 'Mentor',
+      description: 'Took Zahra under his wing when her parents died. She cannot say no to him.',
+      relationship: 'ally',
+      agenda: 'Get the datapad out of the Leton Corporation site before it is sealed'
+    });
+    await createNPC(campaignId, {
+      name: 'Melina Reade',
+      concept: 'Underworld Hacker',
+      description: 'A trusted contact who might provide crucial intel.',
+      relationship: 'ally',
+      tags: ['Trusted Hacker']
+    });
+    await createNPC(campaignId, {
+      name: 'Rael',
+      concept: 'Corporate Fixer',
+      description: 'Works for the corporation. Will not help directly, but may leave a door open.',
+      relationship: 'neutral'
+    });
+    await createNPC(campaignId, {
+      name: 'The Leton Corporation',
+      kind: 'faction',
+      concept: 'Corporation',
+      description: 'Owns the site where the datapad is kept. The site is decommissioned by end of week.',
+      relationship: 'enemy'
+    });
+    await createNPC(campaignId, {
+      name: 'The Naturalist Order',
+      kind: 'faction',
+      concept: 'Anti-technology movement',
+      description: 'Zahra\'s Nemesis: a group that seeks to suppress technological progress.',
+      relationship: 'enemy'
+    });
+
+    await createLocation(
+      campaignId,
+      'Leton Corporation subsidiary',
+      'The site that holds the datapad. Security is lighter at night.'
+    );
+
+    await createThread(
+      campaignId,
+      'Steal the datapad for Tobias',
+      'Get the datapad out of the Leton Corporation site before it is decommissioned by end of week.'
+    );
+
+    // A first session to start playing in
+    await createSession(campaignId, 'Into the Leton Subsidiary');
 
     console.log('✅ Sample data initialized!');
   } catch (error) {
