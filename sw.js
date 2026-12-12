@@ -13,7 +13,7 @@
  * (`npm test` fails while it is out of date).
  */
 
-const CACHE_VERSION = 'loner-52499e24b6';
+const CACHE_VERSION = 'loner-dc35474d7f';
 const CACHE_NAME = `loner-cache-${CACHE_VERSION}`;
 
 const PRECACHE_URLS = [
@@ -73,6 +73,7 @@ const PRECACHE_URLS = [
   './js/action.js',
   './js/temporal.js',
   './js/modules.js',
+  './js/pwa.js',
   './js/rules/oracle.js',
   './js/rules/cinematic.js',
   './js/rules/temporal.js',
@@ -134,8 +135,13 @@ self.addEventListener('install', (event) => {
       // cache: 'reload' skips the browser's HTTP cache, so a new
       // CACHE_VERSION never precaches a stale copy of a changed file.
       .then((cache) => cache.addAll(PRECACHE_URLS.map(url => new Request(url, { cache: 'reload' }))))
-      .then(() => self.skipWaiting())
   );
+  // No skipWaiting() here: a new version waits until the user presses
+  // "Update" (see js/pwa.js), so an open page never mixes old and new files.
+});
+
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'SKIP_WAITING') self.skipWaiting();
 });
 
 self.addEventListener('activate', (event) => {

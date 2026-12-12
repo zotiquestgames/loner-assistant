@@ -3029,3 +3029,25 @@ label.choice {
 .app-footer a:hover {
   text-decoration: underline;
 }
+
+/* ==================== SAFE AREAS (installed app on iOS) ==================== */
+/* With viewport-fit=cover and the black-translucent status bar, the page
+   runs under the status bar and the rounded corners. env() is 0 elsewhere. */
+body {
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.navbar {
+  /* A border, not padding, so the breakpoint padding rules stay as they are */
+  border-top: env(safe-area-inset-top) solid var(--surface-card-alt);
+}
+
+.toast-container {
+  top: calc(var(--space-lg) + env(safe-area-inset-top));
+}
+
+.toast-action {
+  white-space: nowrap;
+}

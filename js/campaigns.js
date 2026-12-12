@@ -17,6 +17,7 @@ import { showEventPanel } from './events.js';
 import { showChallengeTracksPanel } from './challenge-tracks.js';
 import { displayLeverage } from './leverage.js';
 import { applyModules } from './modules.js';
+import { requestPersistentStorage } from './pwa.js';
 
 /**
  * Display current campaign info in sidebar
@@ -95,6 +96,9 @@ export async function createNewCampaign() {
 
     // Set as active and save state
     setCurrentCampaign(campaignId, sessionId);
+
+    // There is now data worth keeping: ask the browser not to clear it
+    requestPersistentStorage().catch(() => {});
 
     // Close modal
     UI.closeModal();

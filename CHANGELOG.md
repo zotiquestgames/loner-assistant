@@ -12,6 +12,25 @@ All notable changes to Loner Assistant are documented here.
 - **Delete All Data** button in Tools > Data Management. It erases the
   IndexedDB database, localStorage and the offline cache after a
   confirmation. Before, this was only available from the browser console.
+- **Install and offline use** in Tools > Data Management: an Install App
+  button where the browser offers one, Add to Home Screen steps on iPhone
+  and iPad, and the state of the local data storage.
+- **Persistent storage**: the app asks the browser to keep its data
+  (`navigator.storage.persist()`) once a campaign exists and when the app
+  is installed, with a Keep My Data button as a fallback. Without it the
+  browser may clear IndexedDB when space runs low, and Safari after 7 days
+  without a visit.
+- **Manifest**: `id`, `lang`, `categories` and four screenshots (two wide,
+  two narrow), so Chrome shows the richer install dialog.
+
+### Changed
+
+- **Updates**: a new version no longer takes over the open page on its
+  own. A notice with an Update button activates it and reloads the page,
+  so old and new files are never mixed.
+- **iOS**: `viewport-fit=cover` with safe-area insets, so the translucent
+  status bar no longer covers the navbar of the installed app;
+  `mobile-web-app-capable` added next to the deprecated Apple meta tag.
 
 ### Fixed
 
