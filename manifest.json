@@ -1,12 +1,21 @@
 {
+  "id": "./",
   "name": "Loner Assistant",
   "short_name": "Loner",
   "description": "A companion tool for the Loner solo RPG system",
+  "lang": "en",
+  "dir": "ltr",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#efe9e0",
   "theme_color": "#241f1a",
+  "categories": [
+    "games",
+    "entertainment",
+    "utilities"
+  ],
   "icons": [
     {
       "src": "assets/icons-pwa/icon-192.png?v=3",
@@ -25,6 +34,34 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/screenshots/wide-1.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Oracle, scene and session notes"
+    },
+    {
+      "src": "assets/screenshots/wide-2.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Roll tables and supplements"
+    },
+    {
+      "src": "assets/screenshots/narrow-1.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "label": "Loner Assistant on a phone"
+    },
+    {
+      "src": "assets/screenshots/narrow-2.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "label": "Roll tables on a phone"
     }
   ]
 }

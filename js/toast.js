@@ -32,8 +32,9 @@ const ICONS = {
  * @param {string} message
  * @param {string} type - 'success' | 'error' | 'info' | 'warning'
  * @param {number} duration - ms, 0 = no auto-close
+ * @param {{label: string, onClick: Function}} [action] - optional button
  */
-export function showToast(message, type = 'info', duration = 3000) {
+export function showToast(message, type = 'info', duration = 3000, action = null) {
   const el = ensureContainer();
 
   const toast = document.createElement('div');
@@ -44,6 +45,17 @@ export function showToast(message, type = 'info', duration = 3000) {
     <button class="toast-close" title="Close">×</button>
   `;
   toast.querySelector('.toast-close').addEventListener('click', () => toast.remove());
+
+  if (action) {
+    const button = document.createElement('button');
+    button.className = 'btn btn-primary btn-sm toast-action';
+    button.textContent = action.label;
+    button.addEventListener('click', () => {
+      toast.remove();
+      action.onClick();
+    });
+    toast.querySelector('.toast-close').before(button);
+  }
 
   el.appendChild(toast);
 
