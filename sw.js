@@ -13,7 +13,7 @@
  * (`npm test` fails while it is out of date).
  */
 
-const CACHE_VERSION = 'loner-dc35474d7f';
+const CACHE_VERSION = 'loner-6e70912797';
 const CACHE_NAME = `loner-cache-${CACHE_VERSION}`;
 
 const PRECACHE_URLS = [
@@ -126,7 +126,9 @@ const PRECACHE_URLS = [
   './data/tables/flavors/rocketpunk-inspired.js',
   './data/tables/supplements/spacer.js',
   './data/tables/flavors/spacer-inspired.js',
-  './data/tables/flavors/mech-requiem-inspired.js'
+  './data/tables/flavors/mech-requiem-inspired.js',
+  './data/tables/supplements/lost-worlds.js',
+  './data/tables/flavors/lost-worlds-inspired.js'
 ];
 
 self.addEventListener('install', (event) => {
