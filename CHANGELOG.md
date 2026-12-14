@@ -23,8 +23,16 @@ All notable changes to Loner Assistant are documented here.
 - **Manifest**: `id`, `lang`, `categories` and four screenshots (two wide,
   two narrow), so Chrome shows the richer install dialog.
 
+- **Lost Worlds supplement** (Loner: Lost Worlds!, released 2026-12-14):
+  25 adventure tables, Nicknames, the character generator (Concepts,
+  Skills, Frailties, Gear, female and male names, surnames) and a Get
+  Inspired flavor, from `loner/docs/geared_towards_loner/lost_worlds.md`.
+
 ### Changed
 
+- **`md_to_table.py`** drops the number of a numbered table title
+  ("1. Why You Went" becomes "Why You Went"): the number belongs to the
+  book's index, and an id that starts with a digit breaks the data file.
 - **Updates**: a new version no longer takes over the open page on its
   own. A notice with an Update button activates it and reloads the page,
   so old and new files are never mixed.
