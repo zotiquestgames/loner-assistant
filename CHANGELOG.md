@@ -23,6 +23,12 @@ All notable changes to Loner Assistant are documented here.
 - **Manifest**: `id`, `lang`, `categories` and four screenshots (two wide,
   two narrow), so Chrome shows the richer install dialog.
 
+- **Dungeoneer supplement, revised edition** (planned release 2027-01-04):
+  14 adventure tables, Flavor Tags and Sample Spell Tags, and the revised
+  Skills, Frailties and Gear, from the revised text of Loner: Dungeoneer in
+  `loner`. Stress Tags and Fatigue Tags are gone: the revised rules use the
+  Status Track with one Flavor Tags table.
+
 - **Lost Worlds supplement** (Loner: Lost Worlds!, released 2026-12-14):
   25 adventure tables, Nicknames, the character generator (Concepts,
   Skills, Frailties, Gear, female and male names, surnames) and a Get
