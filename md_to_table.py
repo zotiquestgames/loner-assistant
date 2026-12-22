@@ -172,14 +172,6 @@ def parse_subtable(table_content):
             continue
         entries[code] = desc
 
-    # Two text columns ("Faction", "What They're Doing Now") are joined as
-    # "Faction: agenda". Wider tables (spell lists, price lists) keep the
-    # first column only, as before.
-    for match in re.finditer(r'^\|\s*(\d{2})\s*\|([^|\n]+)\|([^|\n]+)\|\s*$', table_content, re.MULTILINE):
-        first, second = (strip_markdown_emphasis(match.group(n).strip()) for n in (2, 3))
-        if first and second and not re.fullmatch(r'\d{2}', second):
-            entries[match.group(1)] = f'{first}: {second}'
-
     if not entries:
         grid_row_pattern = (
             r'^\|\s*\*{0,2}([1-6])\*{0,2}\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|'
