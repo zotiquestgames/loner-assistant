@@ -23,6 +23,12 @@ All notable changes to Loner Assistant are documented here.
 - **Manifest**: `id`, `lang`, `categories` and four screenshots (two wide,
   two narrow), so Chrome shows the richer install dialog.
 
+- **Cog & Compass supplement, revised edition** (planned release
+  2027-03-01): tables, names and traits from the revised text in `loner`,
+  with period terms. Steamboat Encounters takes the place of Steambot
+  Encounters. The Get Inspired flavor follows the book and its tables no
+  longer carry the Cozy Fantasy name.
+
 - **Lost Worlds supplement** (Loner: Lost Worlds!, released 2026-12-14):
   25 adventure tables, Nicknames, the character generator (Concepts,
   Skills, Frailties, Gear, female and male names, surnames) and a Get

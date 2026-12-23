@@ -10,46 +10,46 @@ export default {
     tables: {
       verbs: {
         id: 'verbs',
-        name: 'Cozy Fantasy Action Verbs',
+        name: 'Cog & Compass Action Verbs',
         category: 'get-inspired',
         rollType: 'subtable',
         entries: [
-                  ['calibrate', 'transfer', ' purchase', ' partition', '  conceal', ' procure'],
-                  ['maintain ', ' study  ', '  inquire', '   amplify', '  receive', ' envision'],
-                  ['construct', 'operate ', 'retrofit ', '  impair  ', '  accrue ', ' rotate'],
-                  ['distribute', 'deliver', ' simulate', ' elucidate', ' enhance ', ' discharge'],
-                  ['confront ', ' broaden', ' establish', 'assemble', '  favor  ', ' integrate'],
-                  ['navigate ', ' desire ', '  overlook', 'desiccate', 'hire', 'demolish']
+          ['calibrate', 'transfer', 'purchase', 'partition', 'conceal', 'procure'],
+          ['maintain', 'study', 'inquire', 'amplify', 'receive', 'envision'],
+          ['construct', 'operate', 'retrofit', 'impair', 'accrue', 'rotate'],
+          ['distribute', 'deliver', 'simulate', 'elucidate', 'enhance', 'discharge'],
+          ['confront', 'broaden', 'establish', 'assemble', 'favor', 'integrate'],
+          ['navigate', 'desire', 'overlook', 'desiccate', 'hire', 'demolish']
         ]
       },
 
       adjectives: {
         id: 'adjectives',
-        name: 'Cozy Fantasy Adjectives',
+        name: 'Cog & Compass Adjectives',
         category: 'get-inspired',
         rollType: 'subtable',
         entries: [
-                  ['periodic', 'flawed', 'vulgar', 'limited', 'sturdy', 'enduring'],
-                  ['spectral', 'intricate', 'legitimate', 'well-versed', ' marvelous', 'common'],
-                  ['illustrative', 'cunning', 'impoverished', 'dignified', 'reflective ', ' whimsical'],
-                  ['sleek', 'obsolete', 'stable', 'slack', 'obliging', 'icy'],
-                  ['silent', 'tempestuous', 'eerie', 'frenzied', 'inherent', 'tardy'],
-                  ['grandiose', 'haughty', 'unwholesome', 'vast', 'aggressive', 'winsome']
+          ['periodic', 'flawed', 'vulgar', 'limited', 'sturdy', 'enduring'],
+          ['spectral', 'intricate', 'legitimate', 'well-versed', 'marvelous', 'common'],
+          ['illustrative', 'cunning', 'impoverished', 'dignified', 'reflective', 'whimsical'],
+          ['sleek', 'obsolete', 'stable', 'slack', 'obliging', 'icy'],
+          ['silent', 'tempestuous', 'eerie', 'frenzied', 'inherent', 'tardy'],
+          ['grandiose', 'haughty', 'unwholesome', 'vast', 'aggressive', 'winsome']
         ]
       },
 
       nouns: {
         id: 'nouns',
-        name: 'Cozy Fantasy Nouns',
+        name: 'Cog & Compass Nouns',
         category: 'get-inspired',
         rollType: 'subtable',
         entries: [
-                  ["project","platform","overhaul","script","spectacle","locale"],
-                  ["facade","spectacle","domicile","pouch","gauge","genesis"],
-                  ["manifesto","movement","commerce","recollection","opportunity","leakage"],
-                  ["apparatus","colleague","dialogue","essence","data","tariff"],
-                  ["phrase","dawn","boundary","chamber","network","encampment"],
-                  ["mechanism","revenue","function","wit","declaration","debate"]
+          ['project', 'platform', 'overhaul', 'script', 'spectacle', 'locale'],
+          ['facade', 'engine', 'domicile', 'pouch', 'gauge', 'genesis'],
+          ['manifesto', 'movement', 'commerce', 'recollection', 'opportunity', 'leakage'],
+          ['apparatus', 'colleague', 'dialogue', 'essence', 'data', 'tariff'],
+          ['phrase', 'dawn', 'boundary', 'chamber', 'network', 'encampment'],
+          ['mechanism', 'revenue', 'function', 'wit', 'declaration', 'debate']
         ]
       }
     }
