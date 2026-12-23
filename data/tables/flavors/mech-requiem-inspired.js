@@ -20,7 +20,7 @@ export default {
       rollType: '2d6',
       entries: [
         ['command', 'navigate', 'hack', 'deploy', 'fortify', 'salvage'],
-        ['operate', 'synthesize', 'interrogate', 'fortify', 'encode', 'strategize'],
+        ['operate', 'synthesize', 'interrogate', 'override', 'encode', 'strategize'],
         ['augment', 'recalibrate', 'substitute', 'sabotage', 'reconstruct', 'maneuver'],
         ['network', 'transmit', 'simulate', 'clarify', 'enhance', 'disrupt'],
         ['confront', 'adapt', 'establish', 'assemble', 'prioritize', 'integrate'],
