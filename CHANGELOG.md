@@ -27,6 +27,9 @@ All notable changes to Loner Assistant are documented here.
   25 adventure tables, Nicknames, the character generator (Concepts,
   Skills, Frailties, Gear, female and male names, surnames) and a Get
   Inspired flavor, from `loner/docs/geared_towards_loner/lost_worlds.md`.
+- **Magic supplement** (Loner: Magic): Traditions, Prices and Links (d66)
+  and the Words, a verb table and a noun table (d6) for each of the seven
+  genres, from `loner/docs/core/magic.md`.
 
 ### Changed
 

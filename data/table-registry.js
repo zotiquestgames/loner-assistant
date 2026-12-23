@@ -422,6 +422,14 @@ export const supplements = [
     enabled: true,
     flavorOf: 'get-inspired',
     description: 'Get Inspired flavor themed for Lost Worlds adventures'
+  },
+  {
+    id: 'magic',
+    name: 'Magic',
+    file: 'tables/supplements/magic.js',
+    version: '1.0',
+    enabled: true,
+    description: 'Words for seven genres, Traditions, Prices and Links for the Loner: Magic supplement'
   }
   // Template for adding new supplements:
   // {
