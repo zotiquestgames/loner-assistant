@@ -24,7 +24,7 @@ All notable changes to Loner Assistant are documented here.
   two narrow), so Chrome shows the richer install dialog.
 
 - **Paranormal Files supplement, revised edition** (planned release
-  2027-06-07): the 30 adventure tables, names and traits from the revised
+  2027-02-01): the 30 adventure tables, names and traits from the revised
   text in `loner`. "Strange Cult Activities" is now "Cult Activities".
 
 - **Lost Worlds supplement** (Loner: Lost Worlds!, released 2026-12-14):
