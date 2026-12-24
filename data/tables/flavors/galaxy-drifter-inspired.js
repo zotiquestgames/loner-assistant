@@ -24,7 +24,7 @@ export default {
         ['Trade', 'Repair', 'Sabotage', 'Persuade', 'Ambush', 'Explore'],
         ['Steal', 'Decode', 'Pilot', 'Threaten', 'Pursue', 'Rescue'],
         ['Gamble', 'Hide', 'Fight', 'Bribe', 'Survive', 'Betray'],
-        ['Search', 'Destroy', 'Create', 'Deceive', 'Challenge', 'Deliver'],
+        ['Search', 'Destroy', 'Create', 'Deceive', 'Challenge', 'Deliver']
       ]
     },
     adjectives: {
@@ -38,7 +38,7 @@ export default {
         ['Broken', 'Stolen', 'Lost', 'Secret', 'Forbidden', 'Rare'],
         ['Hostile', 'Neutral', 'Friendly', 'Corrupt', 'Honest', 'Deceptive'],
         ['Advanced', 'Primitive', 'Standard', 'Modified', 'Original', 'Fake'],
-        ['Rich', 'Poor', 'Famous', 'Unknown', 'Powerful', 'Weak'],
+        ['Rich', 'Poor', 'Famous', 'Unknown', 'Powerful', 'Weak']
       ]
     },
     nouns: {
@@ -52,7 +52,7 @@ export default {
         ['Map', 'Key', 'Document', 'Artifact', 'Sample', 'Code'],
         ['Contact', 'Enemy', 'Ally', 'Target', 'Witness', 'Guide'],
         ['Route', 'Signal', 'Message', 'Package', 'Container', 'Vehicle'],
-        ['Facility', 'Organization', 'Government', 'Corporation', 'Cult', 'Family'],
+        ['Facility', 'Organization', 'Government', 'Corporation', 'Cult', 'Family']
       ]
     }
   }

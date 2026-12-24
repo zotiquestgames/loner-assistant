@@ -23,6 +23,10 @@ All notable changes to Loner Assistant are documented here.
 - **Manifest**: `id`, `lang`, `categories` and four screenshots (two wide,
   two narrow), so Chrome shows the richer install dialog.
 
+- **Galaxy Drifter supplement, revised edition** (planned release
+  2027-04-05): the adventure tables and World Types from the revised text in
+  `loner`.
+
 - **Lost Worlds supplement** (Loner: Lost Worlds!, released 2026-12-14):
   25 adventure tables, Nicknames, the character generator (Concepts,
   Skills, Frailties, Gear, female and male names, surnames) and a Get
