@@ -23,8 +23,8 @@ export default {
         ['Vanish', 'Stalk', 'Distort', 'Linger', 'Evoke', 'Replicate'],
         ['Echo', 'Bleed', 'Observe', 'Infiltrate', 'Corrupt', 'Reconstruct'],
         ['Encrypt', 'Manifest', 'Merge', 'Displace', 'Decode', 'Nullify'],
-        ['Haunt', 'Fracture', 'Uncover', 'Absorb', 'Wound', 'Scatter'],
-        ['Shift', 'Beckon', 'Conceal', 'Intercept', 'Dismantle', 'Echo'],
+        ['Haunt', 'Rupture', 'Uncover', 'Absorb', 'Wound', 'Scatter'],
+        ['Shift', 'Beckon', 'Conceal', 'Intercept', 'Dismantle', 'Reverse'],
       ]
     },
     adjectives: {
@@ -38,7 +38,7 @@ export default {
         ['Forsaken', 'Artificial', 'Unfinished', 'Distorted', 'Encoded', 'Liminal'],
         ['Uncanny', 'Recursive', 'Unidentified', 'Malevolent', 'Obscured', 'Forbidden'],
         ['Abandoned', 'Empty', 'Anomalous', 'Aberrant', 'Contained', 'Unnatural'],
-        ['Glitching', 'Forgotten', 'Drifting', 'Clandestine', 'Hollowed', 'Watchful'],
+        ['Glitching', 'Forgotten', 'Drifting', 'Clandestine', 'Sealed', 'Watchful'],
       ]
     },
     nouns: {
@@ -49,7 +49,7 @@ export default {
       entries: [
         ['Reflection', 'Broadcast', 'Gateway', 'Ruins', 'Corridor', 'Static'],
         ['Signal', 'Phantom', 'Cipher', 'Mask', 'Transmission', 'Fragments'],
-        ['Artifact', 'Shadow', 'Corridor', 'Paradox', 'Host', 'Residue'],
+        ['Artifact', 'Shadow', 'Witness', 'Paradox', 'Host', 'Residue'],
         ['Threshold', 'Archive', 'Encryption', 'Containment', 'Memory', 'Rift'],
         ['Surveillance', 'Glitch', 'Recording', 'Veil', 'Disruption', 'Identity'],
         ['Entity', 'Whisper', 'Anomaly', 'Thought', 'Laughter', 'Horizon'],
