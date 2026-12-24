@@ -23,6 +23,10 @@ All notable changes to Loner Assistant are documented here.
 - **Manifest**: `id`, `lang`, `categories` and four screenshots (two wide,
   two narrow), so Chrome shows the richer install dialog.
 
+- **Cthulhu supplement, revised edition** (planned release 2027-07-05): the
+  34 adventure tables, names and traits from the revised text in `loner`,
+  with period entries for the 1920s. Skills and surnames are new.
+
 - **Lost Worlds supplement** (Loner: Lost Worlds!, released 2026-12-14):
   25 adventure tables, Nicknames, the character generator (Concepts,
   Skills, Frailties, Gear, female and male names, surnames) and a Get
