@@ -23,6 +23,11 @@ All notable changes to Loner Assistant are documented here.
 - **Manifest**: `id`, `lang`, `categories` and four screenshots (two wide,
   two narrow), so Chrome shows the richer install dialog.
 
+- **Cozy Fantasy supplement, revised edition** (planned release
+  2027-01-04): tables, names and traits from the revised text in `loner`.
+  Unintended Effects and Everyday Wonders take the place of the two older
+  magic tables.
+
 - **Lost Worlds supplement** (Loner: Lost Worlds!, released 2026-12-14):
   25 adventure tables, Nicknames, the character generator (Concepts,
   Skills, Frailties, Gear, female and male names, surnames) and a Get
