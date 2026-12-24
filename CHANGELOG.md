@@ -28,6 +28,11 @@ All notable changes to Loner Assistant are documented here.
   Skills, Frailties, Gear, female and male names, surnames) and a Get
   Inspired flavor, from `loner/docs/geared_towards_loner/lost_worlds.md`.
 
+- **Weird West supplement** (Loner: Weird West, planned release
+  2027-04-23): 25 adventure tables, Nicknames, the character generator
+  (Concepts, Skills, Frailties, Gear, female and male names, surnames) and
+  a Get Inspired flavor.
+
 ### Changed
 
 - **`md_to_table.py`** drops the number of a numbered table title

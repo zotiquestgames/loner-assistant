@@ -422,6 +422,23 @@ export const supplements = [
     enabled: true,
     flavorOf: 'get-inspired',
     description: 'Get Inspired flavor themed for Lost Worlds adventures'
+  },
+  {
+    id: 'weird-west-adventure',
+    name: 'Weird West Adventure Tables',
+    file: 'tables/supplements/weird-west.js',
+    version: '1.0',
+    enabled: true,
+    description: 'Weird West supplemental adventure tables and character generator'
+  },
+  {
+    id: 'weird-west-inspired',
+    name: 'Weird West Inspiration',
+    file: 'tables/flavors/weird-west-inspired.js',
+    version: '1.0',
+    enabled: true,
+    flavorOf: 'get-inspired',
+    description: 'Get Inspired flavor themed for Weird West adventures'
   }
   // Template for adding new supplements:
   // {
