@@ -38,7 +38,7 @@ export default {
         ['Remote', 'Hostile', 'Unique', 'Inaccessible', 'Unstable', 'Secretive'],
         ['Crumbling', 'Vibrant', 'Chaotic', 'Vital', 'Dense', 'Faint'],
         ['Radiant', 'Uncharted', 'Inhabited', 'Shattered', 'Dormant', 'Isolated'],
-        ['Shifting', 'Exotic', 'Vital', 'Forbidding', 'Complex', 'Eerie'],
+        ['Shifting', 'Exotic', 'Silent', 'Forbidding', 'Complex', 'Eerie'],
       ]
     },
     nouns: {

@@ -23,6 +23,11 @@ All notable changes to Loner Assistant are documented here.
 - **Manifest**: `id`, `lang`, `categories` and four screenshots (two wide,
   two narrow), so Chrome shows the richer install dialog.
 
+- **Spacer supplement, revised edition** (planned release 2027-05-03):
+  tables from the revised text in `loner`, with four new entries in Concepts
+  and Frailties and the Goods Table added. The ship tables, the Gear List
+  and the Reputation Tags take the names used in the book.
+
 - **Lost Worlds supplement** (Loner: Lost Worlds!, released 2026-12-14):
   25 adventure tables, Nicknames, the character generator (Concepts,
   Skills, Frailties, Gear, female and male names, surnames) and a Get
