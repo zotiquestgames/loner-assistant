@@ -24,7 +24,7 @@ All notable changes to Loner Assistant are documented here.
   two narrow), so Chrome shows the richer install dialog.
 
 - **Cozy Fantasy supplement, revised edition** (planned release
-  2027-05-03): tables, names and traits from the revised text in `loner`.
+  2027-01-04): tables, names and traits from the revised text in `loner`.
   Unintended Effects and Everyday Wonders take the place of the two older
   magic tables.
 
