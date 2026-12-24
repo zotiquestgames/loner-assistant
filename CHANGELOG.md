@@ -24,7 +24,7 @@ All notable changes to Loner Assistant are documented here.
   two narrow), so Chrome shows the richer install dialog.
 
 - **Galaxy Drifter supplement, revised edition** (planned release
-  2027-08-02): the adventure tables and World Types from the revised text in
+  2027-04-05): the adventure tables and World Types from the revised text in
   `loner`.
 
 - **Lost Worlds supplement** (Loner: Lost Worlds!, released 2026-12-14):
