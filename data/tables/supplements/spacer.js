@@ -18,7 +18,7 @@ export default {
       category: 'character',
       rollType: '2d6',
       entries: [
-        ['Brave Explorer', 'Cunning Smuggler', 'Mercenary Bounty', 'Exiled Aristocrat', 'Retired Military', 'Enigmatic Trader'],
+        ['Brave Explorer', 'Cunning Smuggler', 'Relentless Bounty Hunter', 'Exiled Aristocrat', 'Retired Soldier', 'Enigmatic Trader'],
         ['Rogue Mechanic', 'Aspiring Diplomat', 'Ambitious Miner', 'AI Specialist', 'Drifting Nomad', 'Tech Salvager'],
         ['Idealistic Rebel', 'Mysterious Guide', 'Famed Explorer', 'Obsessed Scholar', 'Ruthless Pirate', 'Galactic Outlaw'],
         ['Visionary Engineer', 'Star Cartographer', 'Bold Diplomat', 'Secretive Agent', 'Rogue Biologist', 'Lost Noble'],
@@ -49,9 +49,9 @@ export default {
         ['Reckless', 'Haunted by Past', 'Greedy', 'Socially Awkward', 'Impulsive', 'Cynical'],
         ['Overconfident', 'Fragile Health', 'Distrustful', 'Perfectionist', 'Paranoid', 'Nostalgic'],
         ['Overambitious', 'Hot Tempered', 'Lone Wolf', 'Guilt-Ridden', 'Superstitious', 'Fearful of Failure'],
-        ['Addictive Personality', 'Crippled Morality', 'Clumsy', 'Ill-Fated', 'Unfocused', 'Cowardly'],
+        ['Addictive Personality', 'Flexible Morals', 'Clumsy', 'Ill-Fated', 'Unfocused', 'Cowardly'],
         ['Stubborn', 'Chronically Late', 'Self-Sabotaging', 'Disorganized', 'Emotionally Distant', 'Power-Hungry'],
-        ['Naïve', 'Regretful', 'Haunted by Guilt', 'Obsessive', 'Secretive', 'Vindictive'],
+        ['Naïve', 'Regretful', 'Easily Bribed', 'Obsessive', 'Secretive', 'Vindictive'],
       ]
     },
     gear: {
@@ -110,74 +110,18 @@ export default {
         ['Etherkin', 'Varion', 'Thalorian', 'Tempestral', 'Krythian', 'Xenarith'],
       ]
     },
-    gear_and_equipment_table: {
-      id: 'gear_and_equipment_table',
-      name: 'Gear and Equipment Table',
+    goods_table: {
+      id: 'goods_table',
+      name: 'Goods Table',
       category: 'random-tables',
       rollType: '2d6',
       entries: [
-        ['Jetpack', 'Portable Oxygen Tank', 'Terrain Mapper', 'Plasma Cutter', 'Emergency Shelter', 'Rations Pack'],
-        ['Phase Blaster', 'Energy Shield', 'Portable Repair Kit', 'Holo-Chart Navigator', 'Heat Regulator', 'Multitool'],
-        ['Radiation Suit', 'Signal Beacon', 'Portable Shield Gen', 'Survival Pack', 'Gravity Anchor Boots', 'Ion Disruptor Rifle'],
-        ['Data Decryptor', 'Recon Drone', 'Stealth Cloak', 'Emergency Breather', 'Medical Scanner', 'Tactical HUD'],
-        ['Xenotech Translator', 'Climbing Harness', 'Cryo-Pack', 'Thermal Generator', 'EMP Grenade', 'Alien Artifact Scanner'],
-        ['Hoverboard', 'Shielded Storage Unit', 'Sonic Disruptor', 'Holo-Cam Recorder', 'Energy Blade', 'Atmospheric Tester'],
-      ]
-    },
-    starhips_traits_names: {
-      id: 'starhips_traits_names',
-      name: 'Starhips Traits: Names',
-      category: 'random-tables',
-      rollType: '2d6',
-      entries: [
-        ['Starlight Shadow', 'Void Whisper', 'Nebula Voyager', 'Iron Phoenix', 'Quantum Echo', 'Celestial Warden'],
-        ['Midnight Horizon', 'Eternal Flame', 'Crimson Hawk', 'Lunar Dagger', 'Radiant Path', 'Spectral Tempest'],
-        ['Solar Wind', 'Silent Reaver', 'Obsidian Wing', 'Horizon Chaser', 'Ether Beacon', 'Nova Seeker'],
-        ['Infinite Horizon', 'Gravity Blade', 'Sapphire Star', 'Echo\'s Legacy', 'Vortex Runner', 'Nightfall Specter'],
-        ['Phantom Veil', 'Azure Arrow', 'Warp Harbinger', 'Starfall Saber', 'Polaris Arc', 'Cosmic Wanderer'],
-        ['Ember Sentinel', 'Ghost Barricade', 'Titan’s Reach', 'Aether Drift', 'Radiant Blade', 'Voidborn Falcon'],
-      ]
-    },
-    modules: {
-      id: 'modules',
-      name: 'Modules',
-      category: 'random-tables',
-      rollType: '2d6',
-      entries: [
-        ['Basic Thrusters', 'Advanced Sensors', 'Hyperdrive Unit', 'Shield Generator', 'Cargo Bay', 'Fuel Tank'],
-        ['Repair Drone Bay', 'Mining Laser', 'Smuggler’s Hold', 'Cloaking Device', 'Advanced Shielding', 'Auto-Turret System'],
-        ['Long-Range Scanner', 'Tractor Beam', 'Science Lab', 'Medical Bay', 'Escape Pods', 'Combat-Grade Hull'],
-        ['Energy Efficient Reactor', 'Advanced Navigation', 'Weapon Hardpoint', 'Boarding Pod', 'EMP Blaster', 'Refrigerated Cargo Hold'],
-        ['Stealth Module', 'Interceptor Drones', 'Gravity Stabilizer', 'Energy Core Upgrade', 'Advanced Life Support', 'Cryo-Chamber'],
-        ['Weapons Array', 'Heavy Armor Plating', 'Atmospheric Thrusters', 'Communication Relay', 'Tactical Display System', 'Drone Launch Bay'],
-      ]
-    },
-    starhips_traits_frailties: {
-      id: 'starhips_traits_frailties',
-      name: 'Starhips Traits: Frailties',
-      category: 'random-tables',
-      rollType: '2d6',
-      entries: [
-        ['Weak Structural Integrity', 'Underpowered Reactor', 'Faulty Navigation System', 'Prone to Overheating', 'Unreliable Hyperdrive', 'Slow Maneuverability'],
-        ['Excessive Fuel Consumption', 'Poor Weaponry', 'Limited Cargo Space', 'Malfunctioning Shields', 'Outdated Technology', 'Inconsistent Sensors'],
-        ['Noisy Engines', 'High Maintenance Costs', 'Unstable AI', 'Fragile Hull', 'Poor Atmospheric Capability', 'Vulnerable to EMPs'],
-        ['Insufficient Crew Capacity', 'Intermittent Power Loss', 'No Defensive Systems', 'Heavy and Cumbersome', 'Short Range Communication', 'Erratic Autopilot'],
-        ['Frequent Engine Misfires', 'Leaky Fuel Tanks', 'Weak Heat Regulation', 'Easily Detected', 'Low Combat Efficiency', 'Uncalibrated Weapons'],
-        ['Incompatible Systems', 'Difficult to Upgrade', 'Fragile Internal Systems', 'No Escape Pods', 'Susceptible to Corrosion', 'Jam-Prone Weapons'],
-      ]
-    },
-    reputation_tags_table: {
-      id: 'reputation_tags_table',
-      name: 'Reputation Tags Table',
-      category: 'random-tables',
-      rollType: '2d6',
-      entries: [
-        ['Trusted Merchant', 'Dependable Trader', 'Faction Ally', 'Blacklisted Trader', 'Dubious Contact', 'Notorious Smuggler'],
-        ['Ethical Broker', 'Honest Negotiator', 'Reliable Supplier', 'Suspicious Character', 'Greedy Opportunist', 'Risk-Taking Dealer'],
-        ['Popular Trader', 'Preferred Partner', 'Loyal Servant', 'Unreliable Dealer', 'Exploitative Merchant', 'Illegal Goods Expert'],
-        ['Benevolent Trader', 'Generous Merchant', 'Renowned Negotiator', 'Tax Avoider', 'Questionable Ethics', 'Known Contrabandist'],
-        ['System Protector', 'Economic Savior', 'Respected Trader', 'Hated by Rivals', 'Ruthless Competitor', 'Disreputable Courier'],
-        ['Legendary Broker', 'Wealthy Benefactor', 'Famous Entrepreneur', 'Untrusted Supplier', 'Dangerous Risk-Taker', 'Outlawed Trader'],
+        ['Basic Rations', 'Luxury Cuisine', 'Fresh Produce', 'Rare Spices', 'Preserved Foods', 'Nutrient Paste'],
+        ['Gold Ingots', 'Platinum Bars', 'Refined Titanium', 'Silver Ore', 'Copper Wires', 'Rare Gems'],
+        ['Advanced AI Chips', 'Holo-Crystals', 'Energy Cells', 'Portable Reactors', 'Fusion Batteries', 'Experimental Devices'],
+        ['Alien Relics', 'Ancient Glyph Tablets', 'Xeno-Biological Samples', 'Unstable Artifacts', 'Alien Weaponry', 'Stasis Relics'],
+        ['Steel Beams', 'Factory Components', 'Mining Tools', 'Construction Drones', 'Lubricant Supplies', 'Waste Materials'],
+        ['Pharmaceutical Kits', 'Antibiotic Serums', 'Cryogenic Supplies', 'Portable Medkits', 'Surgical Equipment', 'Bioengineered Vaccines'],
       ]
     },
     stars: {
@@ -218,13 +162,83 @@ export default {
         ['Xharn\'s Crown', 'Koro Verge', 'Hollow Ember', 'Yiln Crust', 'Zaruun Chain', 'Lintari Coil'],
         ['Frostpin', 'Albor Blight', 'Theta Rocks', 'Vulcari Rim', 'Dros Crag', 'Gelt Shard'],
         ['Bramble Halo', 'Vakhan Field', 'Krelos Rim', 'Quarric Arc', 'Xydra Cloud', 'Emberreach'],
-        ['Rion’s Dust', 'Lethen Drift', 'Kassandra’s Halo', 'Iron Vane', 'Mirix Maw', 'Zenth Cluster'],
+        ['Rion\'s Dust', 'Lethen Drift', 'Kassandra\'s Halo', 'Iron Vane', 'Mirix Maw', 'Zenth Cluster'],
         ['Rookfall', 'Tarn Maw', 'Voidglass', 'Nelma\'s Ring', 'Flayer Crest', 'Galder Ice'],
       ]
     },
-    stations_and_installations_names: {
-      id: 'stations_and_installations_names',
-      name: 'Stations & Installations Names',
+    gear_list: {
+      id: 'gear_list',
+      name: 'Gear List',
+      category: 'random-tables',
+      rollType: '2d6',
+      entries: [
+        ['Jetpack', 'Portable Oxygen Tank', 'Terrain Mapper', 'Plasma Cutter', 'Emergency Shelter', 'Rations Pack'],
+        ['Phase Blaster', 'Energy Shield', 'Portable Repair Kit', 'Holo-Chart Navigator', 'Heat Regulator', 'Multitool'],
+        ['Radiation Suit', 'Signal Beacon', 'Portable Shield Gen', 'Survival Pack', 'Gravity Anchor Boots', 'Ion Disruptor Rifle'],
+        ['Data Decryptor', 'Recon Drone', 'Stealth Cloak', 'Emergency Breather', 'Medical Scanner', 'Tactical HUD'],
+        ['Xenotech Translator', 'Climbing Harness', 'Cryo-Pack', 'Thermal Generator', 'EMP Grenade', 'Alien Artifact Scanner'],
+        ['Hoverboard', 'Shielded Storage Unit', 'Sonic Disruptor', 'Holo-Cam Recorder', 'Energy Blade', 'Atmospheric Tester'],
+      ]
+    },
+    ship_names: {
+      id: 'ship_names',
+      name: 'Ship Names',
+      category: 'random-tables',
+      rollType: '2d6',
+      entries: [
+        ['Starlight Shadow', 'Void Whisper', 'Nebula Voyager', 'Iron Phoenix', 'Quantum Echo', 'Celestial Warden'],
+        ['Midnight Horizon', 'Eternal Flame', 'Crimson Hawk', 'Lunar Dagger', 'Radiant Path', 'Spectral Tempest'],
+        ['Solar Wind', 'Silent Reaver', 'Obsidian Wing', 'Horizon Chaser', 'Ether Beacon', 'Nova Seeker'],
+        ['Infinite Horizon', 'Gravity Blade', 'Sapphire Star', 'Echo\'s Legacy', 'Vortex Runner', 'Nightfall Specter'],
+        ['Phantom Veil', 'Azure Arrow', 'Warp Harbinger', 'Starfall Saber', 'Polaris Arc', 'Cosmic Wanderer'],
+        ['Ember Sentinel', 'Ghost Barricade', 'Titan\'s Reach', 'Aether Drift', 'Radiant Blade', 'Voidborn Falcon'],
+      ]
+    },
+    ship_frailties: {
+      id: 'ship_frailties',
+      name: 'Ship Frailties',
+      category: 'random-tables',
+      rollType: '2d6',
+      entries: [
+        ['Weak Structural Integrity', 'Underpowered Reactor', 'Faulty Navigation System', 'Prone to Overheating', 'Unreliable Hyperdrive', 'Slow Maneuverability'],
+        ['Excessive Fuel Consumption', 'Poor Weaponry', 'Limited Cargo Space', 'Malfunctioning Shields', 'Outdated Technology', 'Inconsistent Sensors'],
+        ['Noisy Engines', 'High Maintenance Costs', 'Unstable AI', 'Fragile Hull', 'Poor Atmospheric Capability', 'Vulnerable to EMPs'],
+        ['Insufficient Crew Capacity', 'Intermittent Power Loss', 'No Defensive Systems', 'Heavy and Cumbersome', 'Short Range Communication', 'Erratic Autopilot'],
+        ['Frequent Engine Misfires', 'Leaky Fuel Tanks', 'Weak Heat Regulation', 'Easily Detected', 'Low Combat Efficiency', 'Uncalibrated Weapons'],
+        ['Incompatible Systems', 'Difficult to Upgrade', 'Fragile Internal Systems', 'No Escape Pods', 'Susceptible to Corrosion', 'Jam-Prone Weapons'],
+      ]
+    },
+    ship_modules: {
+      id: 'ship_modules',
+      name: 'Ship Modules',
+      category: 'random-tables',
+      rollType: '2d6',
+      entries: [
+        ['Basic Thrusters', 'Advanced Sensors', 'Hyperdrive Unit', 'Shield Generator', 'Cargo Bay', 'Fuel Tank'],
+        ['Repair Drone Bay', 'Mining Laser', 'Smuggler\'s Hold', 'Cloaking Device', 'Advanced Shielding', 'Auto-Turret System'],
+        ['Long-Range Scanner', 'Tractor Beam', 'Science Lab', 'Medical Bay', 'Escape Pods', 'Combat-Grade Hull'],
+        ['Energy Efficient Reactor', 'Advanced Navigation', 'Weapon Hardpoint', 'Boarding Pod', 'EMP Blaster', 'Refrigerated Cargo Hold'],
+        ['Stealth Module', 'Interceptor Drones', 'Gravity Stabilizer', 'Energy Core Upgrade', 'Advanced Life Support', 'Cryo-Chamber'],
+        ['Weapons Array', 'Heavy Armor Plating', 'Atmospheric Thrusters', 'Communication Relay', 'Tactical Display System', 'Drone Launch Bay'],
+      ]
+    },
+    reputation_tags: {
+      id: 'reputation_tags',
+      name: 'Reputation Tags',
+      category: 'random-tables',
+      rollType: '2d6',
+      entries: [
+        ['Trusted Merchant', 'Dependable Trader', 'Faction Ally', 'Blacklisted Trader', 'Dubious Contact', 'Notorious Smuggler'],
+        ['Ethical Broker', 'Honest Negotiator', 'Reliable Supplier', 'Suspicious Character', 'Greedy Opportunist', 'Risk-Taking Dealer'],
+        ['Popular Trader', 'Preferred Partner', 'Loyal Servant', 'Unreliable Dealer', 'Exploitative Merchant', 'Illegal Goods Expert'],
+        ['Benevolent Trader', 'Generous Merchant', 'Renowned Negotiator', 'Tax Avoider', 'Questionable Ethics', 'Known Contrabandist'],
+        ['System Protector', 'Economic Savior', 'Respected Trader', 'Hated by Rivals', 'Ruthless Competitor', 'Disreputable Courier'],
+        ['Legendary Broker', 'Wealthy Benefactor', 'Famous Entrepreneur', 'Untrusted Supplier', 'Dangerous Risk-Taker', 'Outlawed Trader'],
+      ]
+    },
+    stations_and_installations: {
+      id: 'stations_and_installations',
+      name: 'Stations & Installations',
       category: 'random-tables',
       rollType: '2d6',
       entries: [
